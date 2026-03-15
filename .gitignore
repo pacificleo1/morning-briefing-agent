@@ -1,0 +1,14 @@
+# Credentials & secrets
+morning_agent/.env
+morning_agent/token.json
+morning_agent/credentials.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
